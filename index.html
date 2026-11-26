@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music — Artist Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="brand">
+      <div class="brand-mark">♫</div>
+      <span>GET ARTIST PRO</span>
+    </div>
+    <nav aria-label="Main navigation">
+      <a class="active" href="#home" data-page="home">home</a>
+      <a href="#feed" data-page="feed">feed</a>
+      <a href="#search" data-page="search">search</a>
+      <a href="#library" data-page="library">library</a>
+      <a href="#upgrade" data-page="upgrade">upgrade</a>
+    </nav>
+  </header>
+
+  <main class="views">
+    <!-- ==================== 1. HOME ==================== -->
+    <div class="view active" id="view-home">
+      <section class="page-banner banner-pink">
+        <div class="banner-icon">★</div>
+        <h1>your likes</h1>
+      </section>
+
+      <section class="favorites" aria-label="Liked tracks">
+        <div class="favorite" data-track="C bool - never go away">
+          <img class="cover-mini" src="https://picsum.photos/seed/track1/120" alt="Album cover">
+          <span>C bool - never go away</span>
+        </div>
+        <div class="favorite" data-track="ain’t nobody loves me better">
+          <img class="cover-mini" src="https://picsum.photos/seed/track2/120" alt="Album cover">
+          <span>ain’t nobody loves me better</span>
+        </div>
+        <div class="favorite" data-track="outside ft ellie goulding">
+          <img class="cover-mini" src="https://picsum.photos/seed/track3/120" alt="Album cover">
+          <span>outside ft ellie goulding</span>
+        </div>
+        <div class="favorite" data-track="don’t let me down">
+          <img class="cover-mini" src="https://picsum.photos/seed/track4/120" alt="Album cover">
+          <span>don’t let me down</span>
+        </div>
+      </section>
+
+      <section class="more">
+        <h2>MORE OF WHAT YOU LIKE</h2>
+        <div class="tiles">
+          <div class="tile-card" data-track="Vibe">
+            <img class="tile" src="https://picsum.photos/seed/mix1/300" alt="Vibe playlist cover">
+            <span class="tile-label">Vibe</span>
+          </div>
+          <div class="tile-card" data-track="Night vibes">
+            <img class="tile" src="https://picsum.photos/seed/mix2/300" alt="Night vibes playlist cover">
+            <span class="tile-label">Night vibes</span>
+          </div>
+          <div class="tile-card" data-track="Vibe Songs">
+            <img class="tile" src="https://picsum.photos/seed/mix3/300" alt="Vibe Songs playlist cover">
+            <span class="tile-label">Vibe Songs</span>
+          </div>
+          <div class="tile-card" data-track="Sunset Chillout Lounge Mix">
+            <img class="tile" src="https://picsum.photos/seed/mix4/300" alt="Sunset Chillout Lounge Mix cover">
+            <span class="tile-label">Sunset Chillout Mix</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== 2. FEED ==================== -->
+    <div class="view" id="view-feed">
+      <section class="page-banner banner-cyan">
+        <div class="banner-icon">⚡</div>
+        <h1>fresh drops & feed</h1>
+      </section>
+
+      <section class="feed-list">
+        <article class="feed-card bg-yellow" data-track="Kygo - Stole The Show (2026 Edit)">
+          <img class="cover-med" src="https://picsum.photos/seed/feed1/160" alt="Cover">
+          <div class="feed-info">
+            <div class="feed-meta">@kygomusic • 2 hours ago</div>
+            <h3>Kygo - Stole The Show (2026 Edit)</h3>
+            <p>Новий літній ремікс вже доступний для прослуховування.</p>
+          </div>
+          <button class="mini-play" aria-label="Play track">▶</button>
+        </article>
+
+        <article class="feed-card bg-purple" data-track="Disclosure - Latch (Live Session)">
+          <img class="cover-med" src="https://picsum.photos/seed/feed2/160" alt="Cover">
+          <div class="feed-info">
+            <div class="feed-meta">@disclosure • yesterday</div>
+            <h3>Disclosure - Latch (Live Session)</h3>
+            <p>Запис живого виступу з Лондона у високій якості.</p>
+          </div>
+          <button class="mini-play" aria-label="Play track">▶</button>
+        </article>
+
+        <article class="feed-card bg-green" data-track="Calvin Harris - Summer (VIP Mix)">
+          <img class="cover-med" src="https://picsum.photos/seed/feed3/160" alt="Cover">
+          <div class="feed-info">
+            <div class="feed-meta">@calvinharris • 3 days ago</div>
+            <h3>Calvin Harris - Summer (VIP Mix)</h3>
+            <p>Спеціальна клубна версія для твоїх вечірніх плейлистів.</p>
+          </div>
+          <button class="mini-play" aria-label="Play track">▶</button>
+        </article>
+      </section>
+    </div>
+
+    <!-- ==================== 3. SEARCH ==================== -->
+    <div class="view" id="view-search">
+      <section class="page-banner banner-yellow">
+        <div class="banner-icon">⌕</div>
+        <h1>explore & search</h1>
+      </section>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Введи назву треку або виконавця..." aria-label="Search music">
+      </div>
+
+      <h2>BROWSE GENRES</h2>
+      <div class="genres-grid">
+        <div class="genre-pill bg-pink" data-genre="pop">POP</div>
+        <div class="genre-pill bg-cyan" data-genre="deep house">DEEP HOUSE</div>
+        <div class="genre-pill bg-purple" data-genre="chillout">CHILLOUT</div>
+        <div class="genre-pill bg-green" data-genre="electronic">ELECTRONIC</div>
+      </div>
+
+      <h2>TRACKS</h2>
+      <div class="search-results" id="searchResults">
+        <div class="favorite" data-track="C bool - never go away">
+          <img class="cover-mini" src="https://picsum.photos/seed/track1/120" alt="Cover">
+          <span>C bool - never go away</span>
+        </div>
+        <div class="favorite" data-track="ain’t nobody loves me better">
+          <img class="cover-mini" src="https://picsum.photos/seed/track2/120" alt="Cover">
+          <span>ain’t nobody loves me better</span>
+        </div>
+        <div class="favorite" data-track="outside ft ellie goulding">
+          <img class="cover-mini" src="https://picsum.photos/seed/track3/120" alt="Cover">
+          <span>outside ft ellie goulding</span>
+        </div>
+        <div class="favorite" data-track="don’t let me down">
+          <img class="cover-mini" src="https://picsum.photos/seed/track4/120" alt="Cover">
+          <span>don’t let me down</span>
+        </div>
+        <div class="favorite" data-track="shape of you">
+          <img class="cover-mini" src="https://picsum.photos/seed/track5/120" alt="Cover">
+          <span>shape of you</span>
+        </div>
+        <div class="favorite" data-track="Midnight City - M83">
+          <img class="cover-mini" src="https://picsum.photos/seed/track6/120" alt="Cover">
+          <span>Midnight City - M83</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== 4. LIBRARY ==================== -->
+    <div class="view" id="view-library">
+      <section class="page-banner banner-purple">
+        <div class="banner-icon">▤</div>
+        <h1>your library</h1>
+      </section>
+
+      <h2>YOUR PLAYLISTS</h2>
+      <div class="tiles">
+        <div class="tile-card" data-track="Liked Tracks Mix">
+          <img class="tile" src="https://picsum.photos/seed/lib1/300" alt="Playlist">
+          <span class="tile-label">Liked Tracks (4)</span>
+        </div>
+        <div class="tile-card" data-track="Workout Energy">
+          <img class="tile" src="https://picsum.photos/seed/lib2/300" alt="Playlist">
+          <span class="tile-label">Workout Energy</span>
+        </div>
+        <div class="tile-card" data-track="Late Night Drive">
+          <img class="tile" src="https://picsum.photos/seed/lib3/300" alt="Playlist">
+          <span class="tile-label">Late Night Drive</span>
+        </div>
+        <div class="tile-card" data-track="Focus & Study">
+          <img class="tile" src="https://picsum.photos/seed/lib4/300" alt="Playlist">
+          <span class="tile-label">Focus & Study</span>
+        </div>
+      </div>
+
+      <h2>RECENTLY PLAYED</h2>
+      <div class="recent-list">
+        <div class="recent-row bg-cyan" data-track="shape of you">
+          <span>1. shape of you</span>
+          <span>03:53</span>
+        </div>
+        <div class="recent-row bg-yellow" data-track="C bool - never go away">
+          <span>2. C bool - never go away</span>
+          <span>03:28</span>
+        </div>
+        <div class="recent-row bg-green" data-track="don’t let me down">
+          <span>3. don’t let me down</span>
+          <span>03:28</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== 5. UPGRADE ==================== -->
+    <div class="view" id="view-upgrade">
+      <section class="page-banner banner-green">
+        <div class="banner-icon">♛</div>
+        <h1>get artist pro</h1>
+      </section>
+
+      <div class="plans-grid">
+        <div class="plan-card bg-yellow">
+          <h3>FREE LISTENER</h3>
+          <div class="price">\$0 <span>/ міс</span></div>
+          <ul>
+            <li>Базова якість звуку (128 kbps)</li>
+            <li>Прослуховування з рекламою</li>
+            <li>До 5 власних плейлистів</li>
+          </ul>
+          <button class="plan-btn" disabled>Поточний план</button>
+        </div>
+
+        <div class="plan-card bg-pink featured-plan">
+          <div class="badge">ПОПУЛЯРНИЙ</div>
+          <h3>LISTENER PLUS</h3>
+          <div class="price">\$4.99 <span>/ міс</span></div>
+          <ul>
+            <li>Висока якість звуку (320 kbps)</li>
+            <li>Жодної реклами</li>
+            <li>Офлайн-завантаження треків</li>
+          </ul>
+          <button class="plan-btn action-upgrade" data-plan="Listener Plus">Обрати Plus</button>
+        </div>
+
+        <div class="plan-card bg-purple">
+          <h3>ARTIST PRO</h3>
+          <div class="price">\$9.99 <span>/ міс</span></div>
+          <ul>
+            <li>Lossless FLAC без втрат</li>
+            <li>Безлімітне завантаження власних треків</li>
+            <li>Детальна статистика прослуховувань</li>
+          </ul>
+          <button class="plan-btn action-upgrade" data-plan="Artist Pro">Стати Artist Pro</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="player">
+    <button class="play" id="play" aria-label="Play">▶</button>
+    <div class="track" id="track">shape of you</div>
+    <div class="status" id="status">paused</div>
+    <button class="player-star" id="like" aria-label="Like track">★</button>
+  </footer>
+</div>
+
+<script>
+const track = document.getElementById('track');
+const status = document.getElementById('status');
+const play = document.getElementById('play');
+let playing = false;
+
+function choose(name) {
+  track.textContent = name;
+  playing = true;
+  play.textContent = 'Ⅱ';
+  status.textContent = 'playing';
+}
+
+// Запуск треку при кліку на картки
+document.addEventListener('click', (e) => {
+  const trackItem = e.target.closest('[data-track]');
+  if (trackItem) {
+    choose(trackItem.dataset.track);
+  }
+});
+
+// Кнопка Play / Pause
+play.addEventListener('click', () => {
+  playing = !playing;
+  play.textContent = playing ? 'Ⅱ' : '▶';
+  status.textContent = playing ? 'playing' : 'paused';
+});
+
+// Зірочка вподобання в плеєрі
+document.getElementById('like').addEventListener('click', (e) => {
+  e.currentTarget.classList.toggle('liked');
+});
+
+// Навігація між сторінками
+const navLinks = document.querySelectorAll('nav a');
+const views = document.querySelectorAll('.view');
+
+function switchPage(pageId) {
+  navLinks.forEach(a => a.classList.toggle('active', a.dataset.page === pageId));
+  views.forEach(v => v.classList.toggle('active', v.id === `view-${pageId}`));
+}
+
+navLinks.forEach(a => {
+  a.addEventListener('click', (e) => {
+    e.preventDefault();
+    const page = a.dataset.page;
+    switchPage(page);
+    history.replaceState(null, '', `#${page}`);
+  });
+});
+
+// Живий пошук на сторінці Search
+const searchInput = document.getElementById('searchInput');
+const searchCards = document.querySelectorAll('#searchResults .favorite');
+
+searchInput.addEventListener('input', (e) => {
+  const query = e.target.value.toLowerCase().trim();
+  searchCards.forEach(card => {
+    const title = card.dataset.track.toLowerCase();
+    card.style.display = title.includes(query) ? 'flex' : 'none';
+  });
+});
+
+// Клік по жанру підставляє його в пошук
+document.querySelectorAll('.genre-pill').forEach(pill => {
+  pill.addEventListener('click', () => {
+    searchInput.value = pill.textContent;
+    searchInput.dispatchEvent(new Event('input'));
+  });
+});
+
+// Кнопки оформлення підписки
+document.querySelectorAll('.action-upgrade').forEach(btn => {
+  btn.addEventListener('click', () => {
+    alert(`Ви обрали тариф: ${btn.dataset.plan}!`);
+  });
+});
+</script>
+</body>
+</html>
